@@ -1,0 +1,4 @@
+Rice stew,food,Oil;fish;onion;pepper
+Breakfast,food,egg;yam;bread;tea.
+food,food,4
+lunch,food,rice;fish;oil.
